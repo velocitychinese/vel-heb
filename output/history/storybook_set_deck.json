@@ -1,6 +1,5 @@
 {
   "deck": [
-    "jungle",
     "snow",
     "garden",
     "desert",
@@ -13,7 +12,8 @@
     "market",
     "beach",
     "forest",
-    "savanna"
+    "savanna",
+    "jungle"
   ],
-  "updated": "2026-11-28T17:57:22.066146"
+  "updated": "2026-11-29T02:52:04.375610"
 }

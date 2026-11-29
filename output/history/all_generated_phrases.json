@@ -28139,7 +28139,28 @@
       "transliteration": "Ten le'shalom le'male et lib'cha.",
       "category": "Positive Life",
       "generated_at": "2026-11-28T17:57:28.809958"
+    },
+    {
+      "english": "My heart is calm.",
+      "hebrew": "ליבי רגוע.",
+      "transliteration": "Libi ragua.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T02:52:10.344980"
+    },
+    {
+      "english": "I feel at peace now.",
+      "hebrew": "אני מרגיש",
+      "transliteration": "Ani margish/a shl'va achshav.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T02:52:10.344993"
+    },
+    {
+      "english": "Stillness brings me joy.",
+      "hebrew": "השקט מביא לי שמחה.",
+      "transliteration": "Hasheket mevi li simcha.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T02:52:10.344995"
     }
   ],
-  "last_updated": "2026-11-28T17:57:28.809960"
+  "last_updated": "2026-11-29T02:52:10.344997"
 }
