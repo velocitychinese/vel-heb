@@ -28181,7 +28181,28 @@
       "transliteration": "Ha'neshima shelcha, e'gen yatziv.",
       "category": "Mindfulness",
       "generated_at": "2026-11-29T11:15:23.283682"
+    },
+    {
+      "english": "Good day to you!",
+      "hebrew": "יום טוב לך!",
+      "transliteration": "Yom tov lecha!",
+      "category": "Greetings",
+      "generated_at": "2026-11-29T18:31:02.880624"
+    },
+    {
+      "english": "Greetings, hope you're well.",
+      "hebrew": "ברכות, מקווה שאתה בסדר.",
+      "transliteration": "Brachot, mekaveh she'ata beseder.",
+      "category": "Greetings",
+      "generated_at": "2026-11-29T18:31:02.880636"
+    },
+    {
+      "english": "Hello there, welcome!",
+      "hebrew": "שלום לך, ברוך הבא!",
+      "transliteration": "Shalom lecha, baruch haba!",
+      "category": "Greetings",
+      "generated_at": "2026-11-29T18:31:02.880638"
     }
   ],
-  "last_updated": "2026-11-29T11:15:23.283684"
+  "last_updated": "2026-11-29T18:31:02.880641"
 }
