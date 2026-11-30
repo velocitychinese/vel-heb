@@ -28223,7 +28223,28 @@
       "transliteration": "Ani tzarich chagorah chadashah.",
       "category": "Clothes",
       "generated_at": "2026-11-30T03:11:23.410168"
+    },
+    {
+      "english": "This feels so good.",
+      "hebrew": "זה מרגיש כל כך טוב.",
+      "transliteration": "Zeh margish kol kach tov",
+      "category": "Joy",
+      "generated_at": "2026-11-30T12:39:19.063192"
+    },
+    {
+      "english": "What a happy day!",
+      "hebrew": "איזה יום שמח!",
+      "transliteration": "Eizeh yom same'ach",
+      "category": "Joy",
+      "generated_at": "2026-11-30T12:39:19.063204"
+    },
+    {
+      "english": "I'm buzzing with happiness.",
+      "hebrew": "אני מזמזם מאושר.",
+      "transliteration": "Ani mezamzem me'ushar",
+      "category": "Joy",
+      "generated_at": "2026-11-30T12:39:19.063206"
     }
   ],
-  "last_updated": "2026-11-30T03:11:23.410170"
+  "last_updated": "2026-11-30T12:39:19.063208"
 }
