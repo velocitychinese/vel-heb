@@ -28202,7 +28202,28 @@
       "transliteration": "Shalom lecha, baruch haba!",
       "category": "Greetings",
       "generated_at": "2026-11-29T18:31:02.880638"
+    },
+    {
+      "english": "This t-shirt, it's very comfortable.",
+      "hebrew": "החולצה הזאת, מאוד נוחה.",
+      "transliteration": "Ha-chultza ha-zot, me'od nochah.",
+      "category": "Clothes",
+      "generated_at": "2026-11-30T03:11:23.410151"
+    },
+    {
+      "english": "Are these shoes waterproof?",
+      "hebrew": "הנעליים האלה, אטומות למים?",
+      "transliteration": "Ha-na'alayim ha-eleh, atumot le'mayim?",
+      "category": "Clothes",
+      "generated_at": "2026-11-30T03:11:23.410166"
+    },
+    {
+      "english": "I need a new belt.",
+      "hebrew": "אני צריך חגורה חדשה.",
+      "transliteration": "Ani tzarich chagorah chadashah.",
+      "category": "Clothes",
+      "generated_at": "2026-11-30T03:11:23.410168"
     }
   ],
-  "last_updated": "2026-11-29T18:31:02.880641"
+  "last_updated": "2026-11-30T03:11:23.410170"
 }
