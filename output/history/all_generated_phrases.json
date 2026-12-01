@@ -28286,7 +28286,28 @@
       "transliteration": "ani ohev lilmod safot hadashot",
       "category": "Sports",
       "generated_at": "2026-12-01T10:27:55.275354"
+    },
+    {
+      "english": "My foot hurts.",
+      "hebrew": "כואבת לי הרגל.",
+      "transliteration": "Ko'evet li ha'regel.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-01T20:28:35.177467"
+    },
+    {
+      "english": "His leg is tired.",
+      "hebrew": "הוא עייף ברגל.",
+      "transliteration": "Hu ayef baregel.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-01T20:28:35.177478"
+    },
+    {
+      "english": "Touch your nose.",
+      "hebrew": "גע באף שלך.",
+      "transliteration": "Ga be'af shelcha.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-01T20:28:35.177479"
     }
   ],
-  "last_updated": "2026-12-01T10:27:55.275357"
+  "last_updated": "2026-12-01T20:28:35.177481"
 }
