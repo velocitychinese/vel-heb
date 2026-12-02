@@ -28328,7 +28328,28 @@
       "transliteration": "Nukhal limtzo shuv shalom.",
       "category": "Forgiveness",
       "generated_at": "2026-12-02T07:50:49.688046"
+    },
+    {
+      "english": "What time is it now?",
+      "hebrew": "בַּמֶּה הַשָּׁעָה עַכְשָׁו?",
+      "transliteration": "Bamah ha'sha'ah achshav?",
+      "category": "Time",
+      "generated_at": "2026-12-02T17:17:23.892404"
+    },
+    {
+      "english": "It's almost noon.",
+      "hebrew": "כִּמְעַט צָהֳרַיִם.",
+      "transliteration": "Kim'at tzahorayim.",
+      "category": "Time",
+      "generated_at": "2026-12-02T17:17:23.892419"
+    },
+    {
+      "english": "We have plenty of time.",
+      "hebrew": "יֵשׁ לָנוּ הַרְבֵּה זְמַן.",
+      "transliteration": "Yesh lanu harbeh zman.",
+      "category": "Time",
+      "generated_at": "2026-12-02T17:17:23.892421"
     }
   ],
-  "last_updated": "2026-12-02T07:50:49.688048"
+  "last_updated": "2026-12-02T17:17:23.892423"
 }
