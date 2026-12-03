@@ -28349,7 +28349,28 @@
       "transliteration": "Yesh lanu harbeh zman.",
       "category": "Time",
       "generated_at": "2026-12-02T17:17:23.892421"
+    },
+    {
+      "english": "The website loads, slowly.",
+      "hebrew": "האתר נטען, לאט.",
+      "transliteration": "Ha'atar nit'an, le'at.",
+      "category": "Technology",
+      "generated_at": "2026-12-03T01:19:06.886657"
+    },
+    {
+      "english": "Is your Wi-Fi working?",
+      "hebrew": "ה-Wi-Fi שלך עובד?",
+      "transliteration": "Ha'Wi-Fi shelcha oved?",
+      "category": "Technology",
+      "generated_at": "2026-12-03T01:19:06.886677"
+    },
+    {
+      "english": "Send the email, please.",
+      "hebrew": "שלח את המייל, בבקשה.",
+      "transliteration": "Shlach et hamail, bevakasha.",
+      "category": "Technology",
+      "generated_at": "2026-12-03T01:19:06.886680"
     }
   ],
-  "last_updated": "2026-12-02T17:17:23.892423"
+  "last_updated": "2026-12-03T01:19:06.886682"
 }
