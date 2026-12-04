@@ -28433,7 +28433,28 @@
       "transliteration": "kama ze ole",
       "category": "Self Improvement",
       "generated_at": "2026-12-04T03:45:12.066981"
+    },
+    {
+      "english": "Can you help me please.",
+      "hebrew": "אתה יכול לעזור לי בבקשה.",
+      "transliteration": "ata yachol la'azor li bevakasha",
+      "category": "Emergency",
+      "generated_at": "2026-12-04T10:59:23.033348"
+    },
+    {
+      "english": "I would like a coffee please.",
+      "hebrew": "אני רוצה קפה בבקשה.",
+      "transliteration": "ani rotze kafe bevakasha",
+      "category": "Emergency",
+      "generated_at": "2026-12-04T10:59:23.033375"
+    },
+    {
+      "english": "The food is delicious today.",
+      "hebrew": "האוכל טעים היום.",
+      "transliteration": "ha'ochel ta'im hayom",
+      "category": "Emergency",
+      "generated_at": "2026-12-04T10:59:23.033377"
     }
   ],
-  "last_updated": "2026-12-04T03:45:12.066982"
+  "last_updated": "2026-12-04T10:59:23.033378"
 }
