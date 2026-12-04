@@ -28454,7 +28454,28 @@
       "transliteration": "ha'ochel ta'im hayom",
       "category": "Emergency",
       "generated_at": "2026-12-04T10:59:23.033377"
+    },
+    {
+      "english": "Let's start the work.",
+      "hebrew": "בואו נתחיל את העבודה.",
+      "transliteration": "Bo'u nat'chil et ha'avoda.",
+      "category": "Work",
+      "generated_at": "2026-12-04T18:49:56.457694"
+    },
+    {
+      "english": "What's the next task?",
+      "hebrew": "מה המשימה הבאה?",
+      "transliteration": "Ma ha'mesima ha'ba'ah?",
+      "category": "Work",
+      "generated_at": "2026-12-04T18:49:56.457711"
+    },
+    {
+      "english": "I need to finish this.",
+      "hebrew": "אני צריך לסיים את זה.",
+      "transliteration": "Ani tzarich lesayem et zeh.",
+      "category": "Work",
+      "generated_at": "2026-12-04T18:49:56.457713"
     }
   ],
-  "last_updated": "2026-12-04T10:59:23.033378"
+  "last_updated": "2026-12-04T18:49:56.457715"
 }
