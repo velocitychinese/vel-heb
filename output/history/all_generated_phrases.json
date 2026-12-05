@@ -28517,7 +28517,28 @@
       "transliteration": "Le'an afa ha-tzipor?",
       "category": "Animals",
       "generated_at": "2026-12-05T11:21:09.746087"
+    },
+    {
+      "english": "Take your time, it's coming.",
+      "hebrew": "קח את הזמן, זה בא.",
+      "transliteration": "Kach et hazman, ze ba.",
+      "category": "Patience",
+      "generated_at": "2026-12-05T18:38:00.153656"
+    },
+    {
+      "english": "Be calm, it will happen.",
+      "hebrew": "היה רגוע, זה יקרה.",
+      "transliteration": "Hayeh ragua, ze yikreh.",
+      "category": "Patience",
+      "generated_at": "2026-12-05T18:38:00.153671"
+    },
+    {
+      "english": "Don't rush, let it unfold.",
+      "hebrew": "אל תמהר, תן לזה להיפתח.",
+      "transliteration": "Al temaher, ten lezeh lehitpateach.",
+      "category": "Patience",
+      "generated_at": "2026-12-05T18:38:00.153672"
     }
   ],
-  "last_updated": "2026-12-05T11:21:09.746089"
+  "last_updated": "2026-12-05T18:38:00.153673"
 }
