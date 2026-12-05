@@ -28475,7 +28475,28 @@
       "transliteration": "Ani tzarich lesayem et zeh.",
       "category": "Work",
       "generated_at": "2026-12-04T18:49:56.457713"
+    },
+    {
+      "english": "It feels like winter today.",
+      "hebrew": "מרגישים כמו חורף היום.",
+      "transliteration": "Margishim kmo chòref hayom.",
+      "category": "Weather",
+      "generated_at": "2026-12-05T03:23:34.831135"
+    },
+    {
+      "english": "The forecast is for sun.",
+      "hebrew": "התחזית היא לשמש.",
+      "transliteration": "Hatchazit hi lashemèsh.",
+      "category": "Weather",
+      "generated_at": "2026-12-05T03:23:34.831150"
+    },
+    {
+      "english": "What a beautiful spring day!",
+      "hebrew": "איזה יום אביבי יפה!",
+      "transliteration": "Èzeh yom aviví yaféh!",
+      "category": "Weather",
+      "generated_at": "2026-12-05T03:23:34.831153"
     }
   ],
-  "last_updated": "2026-12-04T18:49:56.457715"
+  "last_updated": "2026-12-05T03:23:34.831155"
 }
