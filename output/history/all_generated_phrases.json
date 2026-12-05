@@ -28496,7 +28496,28 @@
       "transliteration": "Èzeh yom aviví yaféh!",
       "category": "Weather",
       "generated_at": "2026-12-05T03:23:34.831153"
+    },
+    {
+      "english": "Look, a playful puppy!",
+      "hebrew": "תראו, גור כלבים שובב!",
+      "transliteration": "Tir'u, gur klavim shovaiv!",
+      "category": "Animals",
+      "generated_at": "2026-12-05T11:21:09.746073"
+    },
+    {
+      "english": "The elephant is enormous.",
+      "hebrew": "הפיל עצום.",
+      "transliteration": "Ha-pil atzum.",
+      "category": "Animals",
+      "generated_at": "2026-12-05T11:21:09.746086"
+    },
+    {
+      "english": "Where did the bird fly?",
+      "hebrew": "לאן עפה הציפור?",
+      "transliteration": "Le'an afa ha-tzipor?",
+      "category": "Animals",
+      "generated_at": "2026-12-05T11:21:09.746087"
     }
   ],
-  "last_updated": "2026-12-05T03:23:34.831155"
+  "last_updated": "2026-12-05T11:21:09.746089"
 }
