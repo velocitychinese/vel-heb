@@ -28538,7 +28538,28 @@
       "transliteration": "Al temaher, ten lezeh lehitpateach.",
       "category": "Patience",
       "generated_at": "2026-12-05T18:38:00.153672"
+    },
+    {
+      "english": "Your Hebrew is really coming along.",
+      "hebrew": "העברית שלך באמת מתקדמת.",
+      "transliteration": "Ha'ivrit shelcha/shelach be'emet mitkademet.",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T03:00:44.951711"
+    },
+    {
+      "english": "Trust your voice, it's strong now.",
+      "hebrew": "סמוך",
+      "transliteration": "S'moch/i al hakol shelcha/shelach, hu chazak achshav.",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T03:00:44.951723"
+    },
+    {
+      "english": "Every practice makes you better.",
+      "hebrew": "כל תרגול משפר אותך.",
+      "transliteration": "Kol tirgul mesaper otcha/otach.",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T03:00:44.951724"
     }
   ],
-  "last_updated": "2026-12-05T18:38:00.153673"
+  "last_updated": "2026-12-06T03:00:44.951726"
 }
