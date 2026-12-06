@@ -28580,7 +28580,28 @@
       "transliteration": "Ten lasafa, leha'ir et darkcha.",
       "category": "Inspiration",
       "generated_at": "2026-12-06T11:10:21.733852"
+    },
+    {
+      "english": "Do you have this in stock?",
+      "hebrew": "יש לך את זה במלאי?",
+      "transliteration": "Esh lekha et zeh bil'mai?",
+      "category": "Shopping",
+      "generated_at": "2026-12-06T18:31:48.205654"
+    },
+    {
+      "english": "What's the price of this item?",
+      "hebrew": "מה המחיר של הפריט הזה?",
+      "transliteration": "Mah ha-mechir shel ha-parit ha-zeh?",
+      "category": "Shopping",
+      "generated_at": "2026-12-06T18:31:48.205670"
+    },
+    {
+      "english": "Can I get a discount?",
+      "hebrew": "אפשר לקבל הנחה?",
+      "transliteration": "Efshar lekabel hach'cha?",
+      "category": "Shopping",
+      "generated_at": "2026-12-06T18:31:48.205672"
     }
   ],
-  "last_updated": "2026-12-06T11:10:21.733854"
+  "last_updated": "2026-12-06T18:31:48.205673"
 }
