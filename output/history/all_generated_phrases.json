@@ -28643,7 +28643,28 @@
       "transliteration": "Hatza ozen kashévet, be'chemla.",
       "category": "Kindness",
       "generated_at": "2026-12-07T12:26:07.645046"
+    },
+    {
+      "english": "Can I see the wine list?",
+      "hebrew": "אפשר לראות את רשימת היינות?",
+      "transliteration": "Efshar lir'ot et reshimat ha'yainot?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T23:34:52.089921"
+    },
+    {
+      "english": "The bill, please.",
+      "hebrew": "את החשבון, בבקשה.",
+      "transliteration": "Et ha'heshbon, bevakasha.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T23:34:52.089936"
+    },
+    {
+      "english": "This is very good.",
+      "hebrew": "זה טעים מאוד.",
+      "transliteration": "Ze ta'im me'od.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-07T23:34:52.089937"
     }
   ],
-  "last_updated": "2026-12-07T12:26:07.645048"
+  "last_updated": "2026-12-07T23:34:52.089938"
 }
