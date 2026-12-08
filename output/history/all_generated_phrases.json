@@ -28706,7 +28706,28 @@
       "transliteration": "Eemi, ha'or hamancha sheli.",
       "category": "Family Terms",
       "generated_at": "2026-12-08T13:49:16.918078"
+    },
+    {
+      "english": "This soup is hearty, and warm.",
+      "hebrew": "המרק הזה, משביע וחם.",
+      "transliteration": "Ha-marak ha-zeh, mashbi'a ve-cham.",
+      "category": "Food",
+      "generated_at": "2026-12-08T21:45:33.445980"
+    },
+    {
+      "english": "I want a big slice, of cake.",
+      "hebrew": "אני רוצה פרוסה גדולה, של עוגה.",
+      "transliteration": "Ani rotzeh prusa gdola, shel uga.",
+      "category": "Food",
+      "generated_at": "2026-12-08T21:45:33.445995"
+    },
+    {
+      "english": "This pasta, is perfectly cooked.",
+      "hebrew": "הפסטה הזו, מבושלת מושלם.",
+      "transliteration": "Ha-pasta ha-zo, mevushelet mushlam.",
+      "category": "Food",
+      "generated_at": "2026-12-08T21:45:33.445997"
     }
   ],
-  "last_updated": "2026-12-08T13:49:16.918080"
+  "last_updated": "2026-12-08T21:45:33.445999"
 }
