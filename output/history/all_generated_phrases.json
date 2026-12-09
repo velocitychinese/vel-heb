@@ -28748,7 +28748,28 @@
       "transliteration": "Kacha omrim et ze.",
       "category": "Education",
       "generated_at": "2026-12-09T06:29:51.714546"
+    },
+    {
+      "english": "Her eyes, a deep ocean blue.",
+      "hebrew": "עיניה, כחול ים עמוק.",
+      "transliteration": "Einay, kachol yam amok.",
+      "category": "Colors",
+      "generated_at": "2026-12-09T15:45:14.170154"
+    },
+    {
+      "english": "A strawberry's sweetness, bright red.",
+      "hebrew": "מתיקות תות, אדום בוהק.",
+      "transliteration": "Metikoot toot, adom bohek.",
+      "category": "Colors",
+      "generated_at": "2026-12-09T15:45:14.170174"
+    },
+    {
+      "english": "The moon shines, pale white.",
+      "hebrew": "הירח זורח, לבן חיוור.",
+      "transliteration": "Ha'yare'ach zore'ach, lavan hivár.",
+      "category": "Colors",
+      "generated_at": "2026-12-09T15:45:14.170177"
     }
   ],
-  "last_updated": "2026-12-09T06:29:51.714548"
+  "last_updated": "2026-12-09T15:45:14.170179"
 }
