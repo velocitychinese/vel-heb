@@ -28727,7 +28727,28 @@
       "transliteration": "Ha-pasta ha-zo, mevushelet mushlam.",
       "category": "Food",
       "generated_at": "2026-12-08T21:45:33.445997"
+    },
+    {
+      "english": "Let's learn a new word today.",
+      "hebrew": "בוא נלמד מילה חדשה היום.",
+      "transliteration": "Bo nilmad mila chadasha hayom.",
+      "category": "Education",
+      "generated_at": "2026-12-09T06:29:51.714533"
+    },
+    {
+      "english": "Can you repeat that, please?",
+      "hebrew": "אתה יכול לחזור על זה, בבקשה?",
+      "transliteration": "Ata yachol lachzor al ze, bevakasha?",
+      "category": "Education",
+      "generated_at": "2026-12-09T06:29:51.714544"
+    },
+    {
+      "english": "This is how you say it.",
+      "hebrew": "ככה אומרים את זה.",
+      "transliteration": "Kacha omrim et ze.",
+      "category": "Education",
+      "generated_at": "2026-12-09T06:29:51.714546"
     }
   ],
-  "last_updated": "2026-12-08T21:45:33.445999"
+  "last_updated": "2026-12-09T06:29:51.714548"
 }
