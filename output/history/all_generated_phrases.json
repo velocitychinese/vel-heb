@@ -28811,7 +28811,28 @@
       "transliteration": "Atid mazhir yoter m'chakeh.",
       "category": "Hope",
       "generated_at": "2026-12-10T10:12:35.326149"
+    },
+    {
+      "english": "What a beautiful song!",
+      "hebrew": "איזה שיר יפה!",
+      "transliteration": "Eize shir yafeh!",
+      "category": "Music",
+      "generated_at": "2026-12-10T17:30:04.421569"
+    },
+    {
+      "english": "Can you hear that beat?",
+      "hebrew": "אתה שומע את הקצב הזה?",
+      "transliteration": "Ata shome'a et ha-ketzev hazeh?",
+      "category": "Music",
+      "generated_at": "2026-12-10T17:30:04.421585"
+    },
+    {
+      "english": "This melody is sad.",
+      "hebrew": "המנגינה הזו עצובה.",
+      "transliteration": "Ha-mangina hazo atzuvah.",
+      "category": "Music",
+      "generated_at": "2026-12-10T17:30:04.421586"
     }
   ],
-  "last_updated": "2026-12-10T10:12:35.326151"
+  "last_updated": "2026-12-10T17:30:04.421587"
 }
