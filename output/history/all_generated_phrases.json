@@ -28769,7 +28769,28 @@
       "transliteration": "Ha'yare'ach zore'ach, lavan hivár.",
       "category": "Colors",
       "generated_at": "2026-12-09T15:45:14.170177"
+    },
+    {
+      "english": "Where can I get a taxi?",
+      "hebrew": "איפה אפשר לקחת מונית?",
+      "transliteration": "Eifo efshar lakachat monit?",
+      "category": "Travel",
+      "generated_at": "2026-12-10T00:36:12.642110"
+    },
+    {
+      "english": "This street is so busy.",
+      "hebrew": "הרחוב הזה כל כך עמוס.",
+      "transliteration": "Ha'rechov hazeh kol kach amos.",
+      "category": "Travel",
+      "generated_at": "2026-12-10T00:36:12.642126"
+    },
+    {
+      "english": "I love the architecture here.",
+      "hebrew": "אני אוהב את הארכיטקטורה כאן.",
+      "transliteration": "Ani ohev et ha'arkhitektura kan.",
+      "category": "Travel",
+      "generated_at": "2026-12-10T00:36:12.642127"
     }
   ],
-  "last_updated": "2026-12-09T15:45:14.170179"
+  "last_updated": "2026-12-10T00:36:12.642129"
 }
