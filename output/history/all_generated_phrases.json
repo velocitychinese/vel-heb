@@ -28790,7 +28790,28 @@
       "transliteration": "Ani ohev et ha'arkhitektura kan.",
       "category": "Travel",
       "generated_at": "2026-12-10T00:36:12.642127"
+    },
+    {
+      "english": "Good things are coming.",
+      "hebrew": "דברים טובים באים.",
+      "transliteration": "D'varim tovim ba'im.",
+      "category": "Hope",
+      "generated_at": "2026-12-10T10:12:35.326132"
+    },
+    {
+      "english": "Keep moving forward.",
+      "hebrew": "תמשיך",
+      "transliteration": "Tam'shich/i l'hitkadem.",
+      "category": "Hope",
+      "generated_at": "2026-12-10T10:12:35.326147"
+    },
+    {
+      "english": "A brighter future awaits.",
+      "hebrew": "עתיד מזהיר יותר מחכה.",
+      "transliteration": "Atid mazhir yoter m'chakeh.",
+      "category": "Hope",
+      "generated_at": "2026-12-10T10:12:35.326149"
     }
   ],
-  "last_updated": "2026-12-10T00:36:12.642129"
+  "last_updated": "2026-12-10T10:12:35.326151"
 }
