@@ -28853,7 +28853,28 @@
       "transliteration": "T'nu l'de'agot'chem, latzuf harḥak.",
       "category": "Health",
       "generated_at": "2026-12-11T03:01:54.591477"
+    },
+    {
+      "english": "That's a huge step, well done!",
+      "hebrew": "זה צעד ענק, כל הכבוד!",
+      "transliteration": "Ze tza'ad anak, kol hakavod!",
+      "category": "Success",
+      "generated_at": "2026-12-11T11:26:37.981051"
+    },
+    {
+      "english": "Hear that? You understood!",
+      "hebrew": "שמעת את זה? הבנת!",
+      "transliteration": "Shama'ta et ze? Havanta!",
+      "category": "Success",
+      "generated_at": "2026-12-11T11:26:37.981066"
+    },
+    {
+      "english": "Amazing progress, truly impressive.",
+      "hebrew": "התקדמות מדהימה, באמת מרשים.",
+      "transliteration": "Hitkadmut madhima, be'emet marshim.",
+      "category": "Success",
+      "generated_at": "2026-12-11T11:26:37.981068"
     }
   ],
-  "last_updated": "2026-12-11T03:01:54.591479"
+  "last_updated": "2026-12-11T11:26:37.981072"
 }
