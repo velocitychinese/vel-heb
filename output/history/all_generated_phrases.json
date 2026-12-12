@@ -28937,7 +28937,28 @@
       "transliteration": "Ze nishma me'ule, bo na'aseh et zeh.",
       "category": "Common Expressions",
       "generated_at": "2026-12-12T11:44:35.798252"
+    },
+    {
+      "english": "When will we meet?",
+      "hebrew": "מתי נפגש?",
+      "transliteration": "Matai nifgash?",
+      "category": "Time",
+      "generated_at": "2026-12-12T17:33:25.118710"
+    },
+    {
+      "english": "It's time to go.",
+      "hebrew": "הגיע הזמן ללכת.",
+      "transliteration": "Higi'a hazman lalekhet.",
+      "category": "Time",
+      "generated_at": "2026-12-12T17:33:25.118727"
+    },
+    {
+      "english": "What time will that be?",
+      "hebrew": "באיזו שעה זה יהיה?",
+      "transliteration": "Be'eizo sha'a ze yihyeh?",
+      "category": "Time",
+      "generated_at": "2026-12-12T17:33:25.118729"
     }
   ],
-  "last_updated": "2026-12-12T11:44:35.798254"
+  "last_updated": "2026-12-12T17:33:25.118731"
 }
