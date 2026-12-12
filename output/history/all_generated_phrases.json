@@ -28916,7 +28916,28 @@
       "transliteration": "Shachrer, et kol ha-metach.",
       "category": "Mindfulness",
       "generated_at": "2026-12-12T03:01:49.176353"
+    },
+    {
+      "english": "What's for dinner, tonight?",
+      "hebrew": "מה יש לאכול הערב?",
+      "transliteration": "Mah yesh le'ehkol ha'erev?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-12T11:44:35.798236"
+    },
+    {
+      "english": "I need a break, please.",
+      "hebrew": "אני צריך הפסקה, בבקשה.",
+      "transliteration": "Ani tsarikh hafsaka, bevakasha.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-12T11:44:35.798251"
+    },
+    {
+      "english": "That sounds great, let's do it.",
+      "hebrew": "זה נשמע מעולה, בוא נעשה את זה.",
+      "transliteration": "Ze nishma me'ule, bo na'aseh et zeh.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-12T11:44:35.798252"
     }
   ],
-  "last_updated": "2026-12-12T03:01:49.176355"
+  "last_updated": "2026-12-12T11:44:35.798254"
 }
