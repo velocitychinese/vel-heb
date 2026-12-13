@@ -28958,7 +28958,28 @@
       "transliteration": "Be'eizo sha'a ze yihyeh?",
       "category": "Time",
       "generated_at": "2026-12-12T17:33:25.118729"
+    },
+    {
+      "english": "Let's try saying this together.",
+      "hebrew": "בואו ננסה להגיד את זה ביחד.",
+      "transliteration": "Bo'u ne'nasé lehagid et zeh beyachad.",
+      "category": "Directions",
+      "generated_at": "2026-12-13T01:49:08.422469"
+    },
+    {
+      "english": "Focus on the rhythm, please.",
+      "hebrew": "תרכזו בקצב, בבקשה.",
+      "transliteration": "Tirkézu bakétsav, bevakasha.",
+      "category": "Directions",
+      "generated_at": "2026-12-13T01:49:08.422484"
+    },
+    {
+      "english": "Try to mimic the pronunciation.",
+      "hebrew": "נסו לחקות את ההגייה.",
+      "transliteration": "Nasu lechakot et hahagiya.",
+      "category": "Directions",
+      "generated_at": "2026-12-13T01:49:08.422486"
     }
   ],
-  "last_updated": "2026-12-12T17:33:25.118731"
+  "last_updated": "2026-12-13T01:49:08.422488"
 }
