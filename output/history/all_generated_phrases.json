@@ -29063,7 +29063,28 @@
       "transliteration": "Ha'atar hazeh iti me'od.",
       "category": "Technology",
       "generated_at": "2026-12-14T09:53:13.667606"
+    },
+    {
+      "english": "My heart beats, just for you.",
+      "hebrew": "ליבי פועם, רק בשבילך",
+      "transliteration": "Libi po'em, rak bishvil'cha/bishvil'ech.",
+      "category": "Love",
+      "generated_at": "2026-12-14T18:12:31.052017"
+    },
+    {
+      "english": "I'm happier, with you by my side.",
+      "hebrew": "אני מאושר",
+      "transliteration": "Ani me'ushar/Me'ushereht yoter, kshe'ata/kshe'at liyadi.",
+      "category": "Love",
+      "generated_at": "2026-12-14T18:12:31.052032"
+    },
+    {
+      "english": "Just thinking of you, makes me smile.",
+      "hebrew": "רק המחשבה עליך",
+      "transliteration": "Rak ha'machshava alecha/aleich, gorem'et li le'chayech.",
+      "category": "Love",
+      "generated_at": "2026-12-14T18:12:31.052033"
     }
   ],
-  "last_updated": "2026-12-14T09:53:13.667608"
+  "last_updated": "2026-12-14T18:12:31.052035"
 }
