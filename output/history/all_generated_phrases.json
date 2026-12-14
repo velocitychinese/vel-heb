@@ -29042,7 +29042,28 @@
       "transliteration": "Ten l'chesed l'hanchot otcha tamid.",
       "category": "Positive Life",
       "generated_at": "2026-12-14T01:35:05.816135"
+    },
+    {
+      "english": "The app is crashing, again.",
+      "hebrew": "האפליקציה קורסת, שוב.",
+      "transliteration": "Ha'aplikatzya korset, shuv.",
+      "category": "Technology",
+      "generated_at": "2026-12-14T09:53:13.667592"
+    },
+    {
+      "english": "Did you install the software?",
+      "hebrew": "התקנת את התוכנה?",
+      "transliteration": "Hitkanta et hatohnah?",
+      "category": "Technology",
+      "generated_at": "2026-12-14T09:53:13.667604"
+    },
+    {
+      "english": "This website is very slow.",
+      "hebrew": "האתר הזה איטי מאוד.",
+      "transliteration": "Ha'atar hazeh iti me'od.",
+      "category": "Technology",
+      "generated_at": "2026-12-14T09:53:13.667606"
     }
   ],
-  "last_updated": "2026-12-14T01:35:05.816137"
+  "last_updated": "2026-12-14T09:53:13.667608"
 }
