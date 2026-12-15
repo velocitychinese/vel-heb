@@ -29126,7 +29126,28 @@
       "transliteration": "Tirgúl osseh mushlam, hamshéch.",
       "category": "Purpose",
       "generated_at": "2026-12-15T15:56:56.133321"
+    },
+    {
+      "english": "What a happy feeling.",
+      "hebrew": "איזה הרגשה שמחה.",
+      "transliteration": "Eizeh ha'r'gasha smecha.",
+      "category": "Joy",
+      "generated_at": "2026-12-15T22:25:23.079966"
+    },
+    {
+      "english": "My heart is full of joy.",
+      "hebrew": "הלב שלי מלא שמחה.",
+      "transliteration": "Ha'lev sheli maleh simcha.",
+      "category": "Joy",
+      "generated_at": "2026-12-15T22:25:23.079978"
+    },
+    {
+      "english": "I feel so good, really.",
+      "hebrew": "אני מרגיש כל כך טוב, באמת.",
+      "transliteration": "Ani margish kol kach tov, be'emet.",
+      "category": "Joy",
+      "generated_at": "2026-12-15T22:25:23.079980"
     }
   ],
-  "last_updated": "2026-12-15T15:56:56.133323"
+  "last_updated": "2026-12-15T22:25:23.079983"
 }
