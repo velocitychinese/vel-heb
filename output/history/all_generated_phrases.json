@@ -29084,7 +29084,28 @@
       "transliteration": "Rak ha'machshava alecha/aleich, gorem'et li le'chayech.",
       "category": "Love",
       "generated_at": "2026-12-14T18:12:31.052033"
+    },
+    {
+      "english": "My eye sees you.",
+      "hebrew": "עיני רואה אותך.",
+      "transliteration": "Einai ro'eh ot'kha.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-15T07:19:50.229276"
+    },
+    {
+      "english": "His hair is brown.",
+      "hebrew": "שערו חום.",
+      "transliteration": "Se'aro chum.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-15T07:19:50.229292"
+    },
+    {
+      "english": "Her face is happy.",
+      "hebrew": "פניה שמחות.",
+      "transliteration": "Paneiha smechot.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-15T07:19:50.229294"
     }
   ],
-  "last_updated": "2026-12-14T18:12:31.052035"
+  "last_updated": "2026-12-15T07:19:50.229295"
 }
