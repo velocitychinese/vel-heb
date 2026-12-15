@@ -29105,7 +29105,28 @@
       "transliteration": "Paneiha smechot.",
       "category": "Body Parts",
       "generated_at": "2026-12-15T07:19:50.229294"
+    },
+    {
+      "english": "Speak your truth, in Hebrew.",
+      "hebrew": "דבר את האמת שלך, בעברית.",
+      "transliteration": "Daber et ha'emet shelcha, be'ivrit.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T15:56:56.133307"
+    },
+    {
+      "english": "Listen carefully, then respond.",
+      "hebrew": "הקשב היטב, ואז ענה.",
+      "transliteration": "Hakashev heitev, ve'az aneh.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T15:56:56.133320"
+    },
+    {
+      "english": "Practice makes perfect, keep going.",
+      "hebrew": "תרגול עושה מושלם, המשך.",
+      "transliteration": "Tirgúl osseh mushlam, hamshéch.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T15:56:56.133321"
     }
   ],
-  "last_updated": "2026-12-15T07:19:50.229295"
+  "last_updated": "2026-12-15T15:56:56.133323"
 }
