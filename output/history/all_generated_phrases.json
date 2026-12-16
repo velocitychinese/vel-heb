@@ -29189,7 +29189,28 @@
       "transliteration": "Nahar zorem be-chofshiyut.",
       "category": "Nature",
       "generated_at": "2026-12-16T09:43:54.479836"
+    },
+    {
+      "english": "Just one more page, please.",
+      "hebrew": "רק עוד עמוד אחד, בבקשה.",
+      "transliteration": "Rak od amud echad, bevakasha.",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T13:51:25.602547"
+    },
+    {
+      "english": "Two small birds, sang a song.",
+      "hebrew": "שתי ציפורים קטנות, שרו שיר.",
+      "transliteration": "Shtei tziporim ktanot, sharu shir.",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T13:51:25.602561"
+    },
+    {
+      "english": "Three wishes, I have for you.",
+      "hebrew": "שלוש משאלות, יש לי בשבילך.",
+      "transliteration": "Shalosh mishalot, yesh li bishvilkha.",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T13:51:25.602562"
     }
   ],
-  "last_updated": "2026-12-16T09:43:54.479838"
+  "last_updated": "2026-12-16T13:51:25.602564"
 }
