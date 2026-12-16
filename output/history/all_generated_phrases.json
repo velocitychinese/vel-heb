@@ -29168,7 +29168,28 @@
       "transliteration": "Hamshich/i, kadima.",
       "category": "Courage",
       "generated_at": "2026-12-16T04:40:11.807769"
+    },
+    {
+      "english": "The wind whispers secrets.",
+      "hebrew": "הרוח לוחשת סודות.",
+      "transliteration": "Ha-ruach locheshet sodot.",
+      "category": "Nature",
+      "generated_at": "2026-12-16T09:43:54.479819"
+    },
+    {
+      "english": "Mountains stand tall.",
+      "hebrew": "הרים עומדים זקופים.",
+      "transliteration": "Harim omdim zcufim.",
+      "category": "Nature",
+      "generated_at": "2026-12-16T09:43:54.479834"
+    },
+    {
+      "english": "A river runs free.",
+      "hebrew": "נהר זורם בחופשיות.",
+      "transliteration": "Nahar zorem be-chofshiyut.",
+      "category": "Nature",
+      "generated_at": "2026-12-16T09:43:54.479836"
     }
   ],
-  "last_updated": "2026-12-16T04:40:11.807771"
+  "last_updated": "2026-12-16T09:43:54.479838"
 }
