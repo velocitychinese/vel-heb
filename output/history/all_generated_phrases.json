@@ -29210,7 +29210,28 @@
       "transliteration": "Shalosh mishalot, yesh li bishvilkha.",
       "category": "Numbers",
       "generated_at": "2026-12-16T13:51:25.602562"
+    },
+    {
+      "english": "Keep practicing, it gets easier.",
+      "hebrew": "המשך להתאמן, זה נעשה קל יותר.",
+      "transliteration": "Hemshekh lehit'amen, zeh na'asah kal yoter.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T19:49:12.161190"
+    },
+    {
+      "english": "Listen, and learn.",
+      "hebrew": "הקשב, ולמד.",
+      "transliteration": "Hakshav, velamed.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T19:49:12.161202"
+    },
+    {
+      "english": "Don't be afraid to make mistakes.",
+      "hebrew": "אל תפחד לעשות טעויות.",
+      "transliteration": "Al tifḥad la'asot ta'uyot.",
+      "category": "Growth",
+      "generated_at": "2026-12-16T19:49:12.161204"
     }
   ],
-  "last_updated": "2026-12-16T13:51:25.602564"
+  "last_updated": "2026-12-16T19:49:12.161205"
 }
