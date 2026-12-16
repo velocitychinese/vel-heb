@@ -29147,7 +29147,28 @@
       "transliteration": "Ani margish kol kach tov, be'emet.",
       "category": "Joy",
       "generated_at": "2026-12-15T22:25:23.079980"
+    },
+    {
+      "english": "Be strong, my friend.",
+      "hebrew": "תִּהְיֶה חָזָק, יָדִי.",
+      "transliteration": "Tihiyeh chazak, yadi.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T04:40:11.807751"
+    },
+    {
+      "english": "Face it head on.",
+      "hebrew": "התמודד",
+      "transliteration": "Hitmoded/i im zeh bifnim.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T04:40:11.807768"
+    },
+    {
+      "english": "Keep going, onward.",
+      "hebrew": "המשיך",
+      "transliteration": "Hamshich/i, kadima.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T04:40:11.807769"
     }
   ],
-  "last_updated": "2026-12-15T22:25:23.079983"
+  "last_updated": "2026-12-16T04:40:11.807771"
 }
