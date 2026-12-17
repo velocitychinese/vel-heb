@@ -29273,7 +29273,28 @@
       "transliteration": "Hane'alayim hachadashot sheli, yékarot?",
       "category": "Clothes",
       "generated_at": "2026-12-17T09:03:24.489759"
+    },
+    {
+      "english": "Your Hebrew is improving daily.",
+      "hebrew": "העברית שלך משתפרת כל יום.",
+      "transliteration": "Ha'ivrit shelcha mishtapereet kol yom.",
+      "category": "Confidence",
+      "generated_at": "2026-12-17T16:17:51.441526"
+    },
+    {
+      "english": "Don't worry, just try to speak.",
+      "hebrew": "אל תדאג",
+      "transliteration": "Al tidag/i, pashut tenaseh/i ledaber.",
+      "category": "Confidence",
+      "generated_at": "2026-12-17T16:17:51.441545"
+    },
+    {
+      "english": "Every word builds your fluency.",
+      "hebrew": "כל מילה בונה את השטף שלך.",
+      "transliteration": "Kol milah boneh et hashetef shelcha.",
+      "category": "Confidence",
+      "generated_at": "2026-12-17T16:17:51.441547"
     }
   ],
-  "last_updated": "2026-12-17T09:03:24.489761"
+  "last_updated": "2026-12-17T16:17:51.441549"
 }
