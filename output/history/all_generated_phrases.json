@@ -29231,7 +29231,28 @@
       "transliteration": "Al tifḥad la'asot ta'uyot.",
       "category": "Growth",
       "generated_at": "2026-12-16T19:49:12.161204"
+    },
+    {
+      "english": "I feel so content right now.",
+      "hebrew": "אני מרגיש כל כך נינוח עכשיו.",
+      "transliteration": "Ani margish kol kach nino'ach achshav.",
+      "category": "Feelings",
+      "generated_at": "2026-12-17T02:04:56.578215"
+    },
+    {
+      "english": "What a pleasant surprise!",
+      "hebrew": "איזו הפתעה נעימה!",
+      "transliteration": "Eizo hapt'ah ne'imah!",
+      "category": "Feelings",
+      "generated_at": "2026-12-17T02:04:56.578230"
+    },
+    {
+      "english": "I'm feeling a bit blue.",
+      "hebrew": "אני קצת מדוכדך.",
+      "transliteration": "Ani ktzat meduchdak.",
+      "category": "Feelings",
+      "generated_at": "2026-12-17T02:04:56.578232"
     }
   ],
-  "last_updated": "2026-12-16T19:49:12.161205"
+  "last_updated": "2026-12-17T02:04:56.578233"
 }
