@@ -29252,7 +29252,28 @@
       "transliteration": "Ani ktzat meduchdak.",
       "category": "Feelings",
       "generated_at": "2026-12-17T02:04:56.578232"
+    },
+    {
+      "english": "A blue shirt, for casual wear.",
+      "hebrew": "חולצה כחולה, ללבוש יום-יומי.",
+      "transliteration": "Chultza kchula, lelivush yom-yomi.",
+      "category": "Clothes",
+      "generated_at": "2026-12-17T09:03:24.489742"
+    },
+    {
+      "english": "Her stylish coat, for the rain.",
+      "hebrew": "המעיל השיקי שלה, לגשם.",
+      "transliteration": "Hama'il hashiki shela, lagéshem.",
+      "category": "Clothes",
+      "generated_at": "2026-12-17T09:03:24.489757"
+    },
+    {
+      "english": "My new shoes, are they expensive?",
+      "hebrew": "הנעליים החדשות שלי, יקרות?",
+      "transliteration": "Hane'alayim hachadashot sheli, yékarot?",
+      "category": "Clothes",
+      "generated_at": "2026-12-17T09:03:24.489759"
     }
   ],
-  "last_updated": "2026-12-17T02:04:56.578233"
+  "last_updated": "2026-12-17T09:03:24.489761"
 }
