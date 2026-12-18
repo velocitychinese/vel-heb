@@ -29336,7 +29336,28 @@
       "transliteration": "Shachrer, v'zorom.",
       "category": "Wisdom",
       "generated_at": "2026-12-18T09:00:18.457251"
+    },
+    {
+      "english": "Let's review our expenses.",
+      "hebrew": "בוא נסקור את ההוצאות שלנו.",
+      "transliteration": "Bo niskor et hahotza'ot shelanu.",
+      "category": "Finance",
+      "generated_at": "2026-12-18T16:04:32.037870"
+    },
+    {
+      "english": "This investment looks promising.",
+      "hebrew": "ההשקעה הזו נראית מבטיחה.",
+      "transliteration": "Ha'hashka'ah hazu nir'et mavticha.",
+      "category": "Finance",
+      "generated_at": "2026-12-18T16:04:32.037886"
+    },
+    {
+      "english": "We need to increase savings.",
+      "hebrew": "אנחנו צריכים להגדיל את החיסכון.",
+      "transliteration": "Anachnu tzerichim le'hagdil et hachisachon.",
+      "category": "Finance",
+      "generated_at": "2026-12-18T16:04:32.037888"
     }
   ],
-  "last_updated": "2026-12-18T09:00:18.457253"
+  "last_updated": "2026-12-18T16:04:32.037889"
 }
