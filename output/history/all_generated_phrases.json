@@ -29294,7 +29294,28 @@
       "transliteration": "Kol milah boneh et hashetef shelcha.",
       "category": "Confidence",
       "generated_at": "2026-12-17T16:17:51.441547"
+    },
+    {
+      "english": "Help me, I'm injured.",
+      "hebrew": "עזרו לי, אני פצוע.",
+      "transliteration": "Azru li, ani patzu'a.",
+      "category": "Emergency",
+      "generated_at": "2026-12-18T01:15:49.702127"
+    },
+    {
+      "english": "Is there a hospital near here?",
+      "hebrew": "יש בית חולים קרוב?",
+      "transliteration": "Yesh beit cholim karov?",
+      "category": "Emergency",
+      "generated_at": "2026-12-18T01:15:49.702139"
+    },
+    {
+      "english": "I need to call the police.",
+      "hebrew": "אני צריך להזעיק משטרה.",
+      "transliteration": "Ani tzarich lehaz'ik mishtara.",
+      "category": "Emergency",
+      "generated_at": "2026-12-18T01:15:49.702141"
     }
   ],
-  "last_updated": "2026-12-17T16:17:51.441549"
+  "last_updated": "2026-12-18T01:15:49.702144"
 }
