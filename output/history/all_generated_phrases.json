@@ -29357,7 +29357,28 @@
       "transliteration": "Anachnu tzerichim le'hagdil et hachisachon.",
       "category": "Finance",
       "generated_at": "2026-12-18T16:04:32.037888"
+    },
+    {
+      "english": "Find your center, then move.",
+      "hebrew": "מצא את מרכזך, ואז תזוז.",
+      "transliteration": "Metza et merkaz'cha, v'az tazuz.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T01:03:08.710467"
+    },
+    {
+      "english": "Steady breath, steady life.",
+      "hebrew": "נשימה יציבה, חיים יציבים.",
+      "transliteration": "Neshimah yetzivah, chayim yetzivim.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T01:03:08.710481"
+    },
+    {
+      "english": "Balance the effort, ease the way.",
+      "hebrew": "אזן את המאמץ, הקל את הדרך.",
+      "transliteration": "Azen et ha'ma'amatz, hakel et ha'derech.",
+      "category": "Balance",
+      "generated_at": "2026-12-19T01:03:08.710482"
     }
   ],
-  "last_updated": "2026-12-18T16:04:32.037889"
+  "last_updated": "2026-12-19T01:03:08.710484"
 }
