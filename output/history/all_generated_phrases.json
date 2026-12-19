@@ -29399,7 +29399,28 @@
       "transliteration": "Ha'kol shelcha, chazak be'Ivrit.",
       "category": "Motivation",
       "generated_at": "2026-12-19T04:53:27.468200"
+    },
+    {
+      "english": "We have a unique bond.",
+      "hebrew": "יש לנו קשר מיוחד.",
+      "transliteration": "Yesh lanu kesher meyuchad.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T08:47:36.498519"
+    },
+    {
+      "english": "Laughter is our language.",
+      "hebrew": "צחוק הוא השפה שלנו.",
+      "transliteration": "Tzchok hu hasafa shelanu.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T08:47:36.498536"
+    },
+    {
+      "english": "Thanks for your support.",
+      "hebrew": "תודה על התמיכה שלך.",
+      "transliteration": "Toda al hatmicha shelcha.",
+      "category": "Friendship",
+      "generated_at": "2026-12-19T08:47:36.498537"
     }
   ],
-  "last_updated": "2026-12-19T04:53:27.468202"
+  "last_updated": "2026-12-19T08:47:36.498538"
 }
