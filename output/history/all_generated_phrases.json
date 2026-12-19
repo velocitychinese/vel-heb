@@ -29420,7 +29420,28 @@
       "transliteration": "Toda al hatmicha shelcha.",
       "category": "Friendship",
       "generated_at": "2026-12-19T08:47:36.498537"
+    },
+    {
+      "english": "We're ready to order now.",
+      "hebrew": "אנחנו מוכנים להזמין.",
+      "transliteration": "Anachnu muchanim lehazmin.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-19T15:22:05.715953"
+    },
+    {
+      "english": "What do you recommend?",
+      "hebrew": "מה אתה ממליץ?",
+      "transliteration": "Ma ata mamlitz?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-19T15:22:05.715968"
+    },
+    {
+      "english": "Is this spicy?",
+      "hebrew": "זה חריף?",
+      "transliteration": "Ze charif?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-19T15:22:05.715970"
     }
   ],
-  "last_updated": "2026-12-19T08:47:36.498538"
+  "last_updated": "2026-12-19T15:22:05.715972"
 }
