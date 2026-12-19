@@ -8,3 +8,5 @@ __pycache__/
 *.pyc
 .env
 scene_storybook/preview.html
+
+scene_grove/preview.html
