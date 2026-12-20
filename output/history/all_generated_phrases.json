@@ -29462,7 +29462,28 @@
       "transliteration": "nitra'e machar, chaver sheli",
       "category": "Weather",
       "generated_at": "2026-12-20T00:31:43.118229"
+    },
+    {
+      "english": "The weather is beautiful outside.",
+      "hebrew": "מזג האוויר יפה בחוץ.",
+      "transliteration": "mezeg ha'avir yafe bachutz",
+      "category": "Animals",
+      "generated_at": "2026-12-20T08:53:31.722199"
+    },
+    {
+      "english": "I am very happy today.",
+      "hebrew": "אני מאוד שמח היום.",
+      "transliteration": "ani me'od sameach hayom",
+      "category": "Animals",
+      "generated_at": "2026-12-20T08:53:31.722217"
+    },
+    {
+      "english": "Learning a language opens new doors.",
+      "hebrew": "לימוד שפה פותח דלתות חדשות.",
+      "transliteration": "limud safa poteach dlatot hadashot",
+      "category": "Animals",
+      "generated_at": "2026-12-20T08:53:31.722219"
     }
   ],
-  "last_updated": "2026-12-20T00:31:43.118231"
+  "last_updated": "2026-12-20T08:53:31.722221"
 }
