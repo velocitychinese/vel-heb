@@ -29441,7 +29441,28 @@
       "transliteration": "Ze charif?",
       "category": "Restaurant",
       "generated_at": "2026-12-19T15:22:05.715970"
+    },
+    {
+      "english": "Have a wonderful weekend.",
+      "hebrew": "סוף שבוע נפלא.",
+      "transliteration": "sof shavua nifla",
+      "category": "Weather",
+      "generated_at": "2026-12-20T00:31:43.118214"
+    },
+    {
+      "english": "Take care of yourself.",
+      "hebrew": "תשמור על עצמך.",
+      "transliteration": "tishmor al atzmecha",
+      "category": "Weather",
+      "generated_at": "2026-12-20T00:31:43.118227"
+    },
+    {
+      "english": "See you tomorrow my friend.",
+      "hebrew": "נתראה מחר, חבר שלי.",
+      "transliteration": "nitra'e machar, chaver sheli",
+      "category": "Weather",
+      "generated_at": "2026-12-20T00:31:43.118229"
     }
   ],
-  "last_updated": "2026-12-19T15:22:05.715972"
+  "last_updated": "2026-12-20T00:31:43.118231"
 }
