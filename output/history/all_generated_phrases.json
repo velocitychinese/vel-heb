@@ -29588,7 +29588,28 @@
       "transliteration": "Higi'a ha'zman.",
       "category": "Time",
       "generated_at": "2026-12-22T03:03:02.617521"
+    },
+    {
+      "english": "Listen to the sounds carefully.",
+      "hebrew": "הקשב לצלילים היטב.",
+      "transliteration": "Hakshav latzlilim heitev.",
+      "category": "Education",
+      "generated_at": "2026-12-22T09:42:48.675324"
+    },
+    {
+      "english": "Practice speaking, don't be shy.",
+      "hebrew": "תרגל דיבור, אל תתבייש.",
+      "transliteration": "Targel dibur, al titbayesh.",
+      "category": "Education",
+      "generated_at": "2026-12-22T09:42:48.675337"
+    },
+    {
+      "english": "Read the sentence aloud.",
+      "hebrew": "קרא את המשפט בקול רם.",
+      "transliteration": "Kra et hamishpat bekol ram.",
+      "category": "Education",
+      "generated_at": "2026-12-22T09:42:48.675339"
     }
   ],
-  "last_updated": "2026-12-22T03:03:02.617523"
+  "last_updated": "2026-12-22T09:42:48.675342"
 }
