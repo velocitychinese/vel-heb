@@ -29672,7 +29672,28 @@
       "transliteration": "Kol tza'ad katan nekhshav.",
       "category": "Perseverance",
       "generated_at": "2026-12-23T09:23:02.725169"
+    },
+    {
+      "english": "Her hair shines in the sun.",
+      "hebrew": "שערה זוהר בשמש.",
+      "transliteration": "Se'arah zoher ba'shemesh",
+      "category": "Body Parts",
+      "generated_at": "2026-12-23T17:13:27.104251"
+    },
+    {
+      "english": "He scratched his head.",
+      "hebrew": "הוא גיגר את ראשו.",
+      "transliteration": "Hu gijger et rosho",
+      "category": "Body Parts",
+      "generated_at": "2026-12-23T17:13:27.104267"
+    },
+    {
+      "english": "My neck feels so stiff.",
+      "hebrew": "הצוואר שלי מרגיש כל כך תפוס.",
+      "transliteration": "Hatzavar sheli margish kol kach tafus",
+      "category": "Body Parts",
+      "generated_at": "2026-12-23T17:13:27.104270"
     }
   ],
-  "last_updated": "2026-12-23T09:23:02.725172"
+  "last_updated": "2026-12-23T17:13:27.104272"
 }
