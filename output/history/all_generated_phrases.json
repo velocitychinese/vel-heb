@@ -29651,7 +29651,28 @@
       "transliteration": "Yesh lachem mashehu kaze?",
       "category": "Shopping",
       "generated_at": "2026-12-23T01:59:09.589855"
+    },
+    {
+      "english": "Keep practicing, you'll get there.",
+      "hebrew": "תמשיכו לתרגל, תגיעו לשם.",
+      "transliteration": "Tamshichu letargel, tagi'u lesham.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T09:23:02.725153"
+    },
+    {
+      "english": "Don't give up, just keep going.",
+      "hebrew": "אל תוותרו, פשוט המשיכו.",
+      "transliteration": "Al tavteru, pashut hamshichu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T09:23:02.725167"
+    },
+    {
+      "english": "Every small step counts.",
+      "hebrew": "כל צעד קטן נחשב.",
+      "transliteration": "Kol tza'ad katan nekhshav.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-23T09:23:02.725169"
     }
   ],
-  "last_updated": "2026-12-23T01:59:09.589858"
+  "last_updated": "2026-12-23T09:23:02.725172"
 }
