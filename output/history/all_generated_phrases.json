@@ -29693,7 +29693,28 @@
       "transliteration": "Hatzavar sheli margish kol kach tafus",
       "category": "Body Parts",
       "generated_at": "2026-12-23T17:13:27.104270"
+    },
+    {
+      "english": "Say this word, please.",
+      "hebrew": "תגיד את המילה הזו, בבקשה.",
+      "transliteration": "Tagid et ha-mila hazu, bevakasha.",
+      "category": "Directions",
+      "generated_at": "2026-12-24T02:17:32.480125"
+    },
+    {
+      "english": "Repeat after me, slowly.",
+      "hebrew": "חזור אחריי, לאט.",
+      "transliteration": "Hazor acharai, le'at.",
+      "category": "Directions",
+      "generated_at": "2026-12-24T02:17:32.480140"
+    },
+    {
+      "english": "Listen to this sound.",
+      "hebrew": "תקשיב לצליל הזה.",
+      "transliteration": "Takshiv la-tzlil hazeh.",
+      "category": "Directions",
+      "generated_at": "2026-12-24T02:17:32.480142"
     }
   ],
-  "last_updated": "2026-12-23T17:13:27.104272"
+  "last_updated": "2026-12-24T02:17:32.480144"
 }
