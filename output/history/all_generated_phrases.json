@@ -29714,7 +29714,28 @@
       "transliteration": "Takshiv la-tzlil hazeh.",
       "category": "Directions",
       "generated_at": "2026-12-24T02:17:32.480142"
+    },
+    {
+      "english": "Thank you, for being there.",
+      "hebrew": "תודה, שהיית שם.",
+      "transliteration": "Toda, shehayita sham.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T09:38:35.695137"
+    },
+    {
+      "english": "This means a lot, to me.",
+      "hebrew": "זה אומר לי הרבה.",
+      "transliteration": "Ze omer li harbeh.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T09:38:35.695148"
+    },
+    {
+      "english": "You're a lifesaver, really.",
+      "hebrew": "הצלת אותי, באמת.",
+      "transliteration": "Hitzalta oti, be'emet.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T09:38:35.695150"
     }
   ],
-  "last_updated": "2026-12-24T02:17:32.480144"
+  "last_updated": "2026-12-24T09:38:35.695154"
 }
