@@ -29798,7 +29798,28 @@
       "transliteration": "Metach yadayim, mamash lemalah.",
       "category": "Health",
       "generated_at": "2026-12-25T09:43:17.684011"
+    },
+    {
+      "english": "Deep roots hold the earth.",
+      "hebrew": "שורשים עמוקים אוחזים באדמה.",
+      "transliteration": "Shorashim amukim okhazim ba'adama.",
+      "category": "Nature",
+      "generated_at": "2026-12-25T17:03:06.384207"
+    },
+    {
+      "english": "Cool shade from the oak.",
+      "hebrew": "צל קריר מהאלון.",
+      "transliteration": "Tzel karir me'ha'alon.",
+      "category": "Nature",
+      "generated_at": "2026-12-25T17:03:06.384223"
+    },
+    {
+      "english": "Sunset paints the sky orange.",
+      "hebrew": "שקיעה צובעת את השמיים בכתום.",
+      "transliteration": "Shkiah tsove'at et hashamayim b'k'tom.",
+      "category": "Nature",
+      "generated_at": "2026-12-25T17:03:06.384225"
     }
   ],
-  "last_updated": "2026-12-25T09:43:17.684012"
+  "last_updated": "2026-12-25T17:03:06.384228"
 }
