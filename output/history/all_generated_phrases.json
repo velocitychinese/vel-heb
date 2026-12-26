@@ -29819,7 +29819,28 @@
       "transliteration": "Shkiah tsove'at et hashamayim b'k'tom.",
       "category": "Nature",
       "generated_at": "2026-12-25T17:03:06.384225"
+    },
+    {
+      "english": "That's a great sentence!",
+      "hebrew": "זו משפט מצוין!",
+      "transliteration": "Zo mishpat metzuyan!",
+      "category": "Success",
+      "generated_at": "2026-12-26T02:04:20.480602"
+    },
+    {
+      "english": "Nice job, really understand it.",
+      "hebrew": "כל הכבוד, באמת מבין",
+      "transliteration": "Kol hakavod, be'emet mevin/ah et zeh.",
+      "category": "Success",
+      "generated_at": "2026-12-26T02:04:20.480614"
+    },
+    {
+      "english": "Bravo! You learned a new word.",
+      "hebrew": "כל הכבוד! למדת מילה חדשה.",
+      "transliteration": "Kol hakavod! Lamadeta milah chadashah.",
+      "category": "Success",
+      "generated_at": "2026-12-26T02:04:20.480616"
     }
   ],
-  "last_updated": "2026-12-25T17:03:06.384228"
+  "last_updated": "2026-12-26T02:04:20.480618"
 }
