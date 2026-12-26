@@ -29840,7 +29840,28 @@
       "transliteration": "Kol hakavod! Lamadeta milah chadashah.",
       "category": "Success",
       "generated_at": "2026-12-26T02:04:20.480616"
+    },
+    {
+      "english": "The music soothes my soul.",
+      "hebrew": "המוזיקה מרגיעה את נשמתי.",
+      "transliteration": "Ha-mu-zi-ka mar-gi-a et nish-ma-ti.",
+      "category": "Music",
+      "generated_at": "2026-12-26T09:15:43.568272"
+    },
+    {
+      "english": "Play that song again, please.",
+      "hebrew": "תנגן את השיר הזה שוב, בבקשה.",
+      "transliteration": "Te-na-gen et ha-shir ha-ze shuv, be-va-ka-sha.",
+      "category": "Music",
+      "generated_at": "2026-12-26T09:15:43.568287"
+    },
+    {
+      "english": "I love the sound of the piano.",
+      "hebrew": "אני אוהב את צליל הפסנתר.",
+      "transliteration": "A-ni o-hev et tz'lil ha-fsa-nter.",
+      "category": "Music",
+      "generated_at": "2026-12-26T09:15:43.568289"
     }
   ],
-  "last_updated": "2026-12-26T02:04:20.480618"
+  "last_updated": "2026-12-26T09:15:43.568290"
 }
