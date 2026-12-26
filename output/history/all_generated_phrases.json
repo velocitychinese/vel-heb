@@ -29861,7 +29861,28 @@
       "transliteration": "A-ni o-hev et tz'lil ha-fsa-nter.",
       "category": "Music",
       "generated_at": "2026-12-26T09:15:43.568289"
+    },
+    {
+      "english": "Could you repeat that, please?",
+      "hebrew": "אפשר לחזור על זה, בבקשה?",
+      "transliteration": "Efshar lachzor al zeh, bevakasha?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-26T16:01:55.991268"
+    },
+    {
+      "english": "I don't understand, yet.",
+      "hebrew": "אני לא מבין, עדיין.",
+      "transliteration": "Ani lo mevin, adayin.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-26T16:01:55.991283"
+    },
+    {
+      "english": "Where is the bathroom, please?",
+      "hebrew": "איפה השירותים, בבקשה?",
+      "transliteration": "Eifo hasherutim, bevakasha?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-26T16:01:55.991285"
     }
   ],
-  "last_updated": "2026-12-26T09:15:43.568290"
+  "last_updated": "2026-12-26T16:01:55.991287"
 }
