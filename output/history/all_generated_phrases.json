@@ -29924,7 +29924,28 @@
       "transliteration": "Simcha shketa, memale'et oti.",
       "category": "Happiness",
       "generated_at": "2026-12-27T09:40:07.059863"
+    },
+    {
+      "english": "Ready to play, today?",
+      "hebrew": "מוכן",
+      "transliteration": "Mukhán/Mukh'ná lehsakhék, hah-yóm?",
+      "category": "Sports",
+      "generated_at": "2026-12-27T16:47:54.990890"
+    },
+    {
+      "english": "We need a goal, now.",
+      "hebrew": "אנחנו צריכים גול, עכשיו.",
+      "transliteration": "Anákhnu tzrikhím gól, akhsháv.",
+      "category": "Sports",
+      "generated_at": "2026-12-27T16:47:54.990906"
+    },
+    {
+      "english": "Great defense, team!",
+      "hebrew": "הגנה מצוינת, קבוצה!",
+      "transliteration": "Haganá metzuyénet, kvutzá!",
+      "category": "Sports",
+      "generated_at": "2026-12-27T16:47:54.990908"
     }
   ],
-  "last_updated": "2026-12-27T09:40:07.059865"
+  "last_updated": "2026-12-27T16:47:54.990910"
 }
