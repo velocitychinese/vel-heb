@@ -29882,7 +29882,28 @@
       "transliteration": "Eifo hasherutim, bevakasha?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-26T16:01:55.991285"
+    },
+    {
+      "english": "This is delicious, thank you.",
+      "hebrew": "זה טעים, תודה רבה.",
+      "transliteration": "Ze ta'im, toda raba.",
+      "category": "Culture",
+      "generated_at": "2026-12-27T01:13:27.893616"
+    },
+    {
+      "english": "It’s a beautiful day.",
+      "hebrew": "זה יום יפה.",
+      "transliteration": "Ze yom yafe.",
+      "category": "Culture",
+      "generated_at": "2026-12-27T01:13:27.893630"
+    },
+    {
+      "english": "Let's walk through the old city.",
+      "hebrew": "בוא נטייל בעיר העתיקה.",
+      "transliteration": "Bo nayatel ba'ir ha'atika.",
+      "category": "Culture",
+      "generated_at": "2026-12-27T01:13:27.893631"
     }
   ],
-  "last_updated": "2026-12-26T16:01:55.991287"
+  "last_updated": "2026-12-27T01:13:27.893633"
 }
