@@ -30050,7 +30050,28 @@
       "transliteration": "Tchusha nehederet, mibifnim.",
       "category": "Joy",
       "generated_at": "2026-12-29T10:15:47.038153"
+    },
+    {
+      "english": "Good day to all of you!",
+      "hebrew": "יום טוב לכולכם!",
+      "transliteration": "Yom tov le'kulam!",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T17:43:36.388351"
+    },
+    {
+      "english": "Greetings, hope you're doing well.",
+      "hebrew": "ברכות, אני מקווה שאתם בסדר.",
+      "transliteration": "Brachot, ani makveh she'atem beseder.",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T17:43:36.388366"
+    },
+    {
+      "english": "Hello there, a warm welcome!",
+      "hebrew": "שלום שם, ברוכים הבאים!",
+      "transliteration": "Shalom sham, bruchim haba'im!",
+      "category": "Greetings",
+      "generated_at": "2026-12-29T17:43:36.388367"
     }
   ],
-  "last_updated": "2026-12-29T10:15:47.038155"
+  "last_updated": "2026-12-29T17:43:36.388369"
 }
