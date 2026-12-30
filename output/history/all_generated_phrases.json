@@ -30071,7 +30071,28 @@
       "transliteration": "Shalom sham, bruchim haba'im!",
       "category": "Greetings",
       "generated_at": "2026-12-29T17:43:36.388367"
+    },
+    {
+      "english": "A table for three, please.",
+      "hebrew": "שולחן לשלושה, בבקשה.",
+      "transliteration": "Shulchan le'shlosha, bevakasha.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-30T02:28:49.855203"
+    },
+    {
+      "english": "This is absolutely delicious!",
+      "hebrew": "זה פשוט טעים להפליא!",
+      "transliteration": "Ze pashut ta'im le'hafli'!",
+      "category": "Restaurant",
+      "generated_at": "2026-12-30T02:28:49.855218"
+    },
+    {
+      "english": "Could I have the dessert menu?",
+      "hebrew": "אפשר לקבל את תפריט הקינוחים?",
+      "transliteration": "Efshar lekabel et taf'rit hakinu'chim?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-30T02:28:49.855220"
     }
   ],
-  "last_updated": "2026-12-29T17:43:36.388369"
+  "last_updated": "2026-12-30T02:28:49.855221"
 }
