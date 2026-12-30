@@ -30092,7 +30092,28 @@
       "transliteration": "Efshar lekabel et taf'rit hakinu'chim?",
       "category": "Restaurant",
       "generated_at": "2026-12-30T02:28:49.855220"
+    },
+    {
+      "english": "This hat, is quite warm.",
+      "hebrew": "הכובע הזה, די חם.",
+      "transliteration": "Ha-kova' ha-ze, di cham.",
+      "category": "Clothes",
+      "generated_at": "2026-12-30T10:07:15.566734"
+    },
+    {
+      "english": "I love this jacket!",
+      "hebrew": "אני אוהב את המעיל הזה!",
+      "transliteration": "Ani ohev et ha-me'il ha-ze!",
+      "category": "Clothes",
+      "generated_at": "2026-12-30T10:07:15.566752"
+    },
+    {
+      "english": "Your jeans, fit perfectly.",
+      "hebrew": "הג'ינס שלך, מתאים בול.",
+      "transliteration": "Ha-jeans shelkha, mat'im bul.",
+      "category": "Clothes",
+      "generated_at": "2026-12-30T10:07:15.566755"
     }
   ],
-  "last_updated": "2026-12-30T02:28:49.855221"
+  "last_updated": "2026-12-30T10:07:15.566758"
 }
