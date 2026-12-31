@@ -30134,7 +30134,28 @@
       "transliteration": "Daber, gam im lo mushlam.",
       "category": "Motivation",
       "generated_at": "2026-12-30T17:28:44.267476"
+    },
+    {
+      "english": "A bit of sun, finally.",
+      "hebrew": "קצת שמש, סוף סוף.",
+      "transliteration": "Ktzaht shemesh, sof sof.",
+      "category": "Weather",
+      "generated_at": "2026-12-31T02:13:02.641011"
+    },
+    {
+      "english": "The sky looks threatening.",
+      "hebrew": "השמיים נראים מבטיחים.",
+      "transliteration": "Hashamayim nir'im mav'ti'chim.",
+      "category": "Weather",
+      "generated_at": "2026-12-31T02:13:02.641023"
+    },
+    {
+      "english": "It's a bit muggy today.",
+      "hebrew": "קצת מחניק היום.",
+      "transliteration": "Ktzaht mach'nik hayom.",
+      "category": "Weather",
+      "generated_at": "2026-12-31T02:13:02.641024"
     }
   ],
-  "last_updated": "2026-12-30T17:28:44.267478"
+  "last_updated": "2026-12-31T02:13:02.641026"
 }
