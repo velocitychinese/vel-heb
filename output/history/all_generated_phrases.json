@@ -30239,7 +30239,28 @@
       "transliteration": "Tigrom le'mishehu, le'hargish tov yoter.",
       "category": "Kindness",
       "generated_at": "2027-01-01T10:29:31.402987"
+    },
+    {
+      "english": "Try to pronounce this word.",
+      "hebrew": "נסו להגות את המילה הזו.",
+      "transliteration": "Nasu lehagot et hamila hazu.",
+      "category": "Education",
+      "generated_at": "2027-01-01T17:58:12.290854"
+    },
+    {
+      "english": "We are learning Hebrew together.",
+      "hebrew": "אנחנו לומדים עברית ביחד.",
+      "transliteration": "Anachnu lomdim ivrit beyachad.",
+      "category": "Education",
+      "generated_at": "2027-01-01T17:58:12.290870"
+    },
+    {
+      "english": "Don't worry about mistakes.",
+      "hebrew": "אל תדאגו מטעויות.",
+      "transliteration": "Al tid'agu meet'otiyot.",
+      "category": "Education",
+      "generated_at": "2027-01-01T17:58:12.290871"
     }
   ],
-  "last_updated": "2027-01-01T10:29:31.402989"
+  "last_updated": "2027-01-01T17:58:12.290873"
 }
