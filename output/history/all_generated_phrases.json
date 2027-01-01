@@ -30197,7 +30197,28 @@
       "transliteration": "Ani mukir/a et hazman shelanu yachad.",
       "category": "Relationships",
       "generated_at": "2026-12-31T17:42:41.004401"
+    },
+    {
+      "english": "The morning is early.",
+      "hebrew": "הבוקר מוקדם.",
+      "transliteration": "Ha-boker mukdam",
+      "category": "Time",
+      "generated_at": "2027-01-01T02:30:16.157434"
+    },
+    {
+      "english": "Daylight is fading now.",
+      "hebrew": "אור היום דועך עכשיו.",
+      "transliteration": "Or ha-yom do'e'ach achshav",
+      "category": "Time",
+      "generated_at": "2027-01-01T02:30:16.157448"
+    },
+    {
+      "english": "Night is falling fast.",
+      "hebrew": "הלילה יורד מהר.",
+      "transliteration": "Ha-layla yored maher",
+      "category": "Time",
+      "generated_at": "2027-01-01T02:30:16.157450"
     }
   ],
-  "last_updated": "2026-12-31T17:42:41.004404"
+  "last_updated": "2027-01-01T02:30:16.157452"
 }
