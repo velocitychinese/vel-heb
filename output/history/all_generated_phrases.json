@@ -30218,7 +30218,28 @@
       "transliteration": "Ha-layla yored maher",
       "category": "Time",
       "generated_at": "2027-01-01T02:30:16.157450"
+    },
+    {
+      "english": "Be a light, for others.",
+      "hebrew": "היה אור, לאחרים.",
+      "transliteration": "Heyeh or, le'acherim.",
+      "category": "Kindness",
+      "generated_at": "2027-01-01T10:29:31.402974"
+    },
+    {
+      "english": "Give what you can, freely.",
+      "hebrew": "תן מה שאתה יכול, בחופשיות.",
+      "transliteration": "Ten ma she'ata yachol, be'chofshiyut.",
+      "category": "Kindness",
+      "generated_at": "2027-01-01T10:29:31.402985"
+    },
+    {
+      "english": "Make someone's day, better.",
+      "hebrew": "תגרום למישהו, להרגיש טוב יותר.",
+      "transliteration": "Tigrom le'mishehu, le'hargish tov yoter.",
+      "category": "Kindness",
+      "generated_at": "2027-01-01T10:29:31.402987"
     }
   ],
-  "last_updated": "2027-01-01T02:30:16.157452"
+  "last_updated": "2027-01-01T10:29:31.402989"
 }
