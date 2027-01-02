@@ -30260,7 +30260,28 @@
       "transliteration": "Al tid'agu meet'otiyot.",
       "category": "Education",
       "generated_at": "2027-01-01T17:58:12.290871"
+    },
+    {
+      "english": "Keep going, you're doing great.",
+      "hebrew": "תמשיך, אתה עושה עבודה נהדרת.",
+      "transliteration": "Tamshikh, ata oseh avoda nehederet.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T02:28:06.808748"
+    },
+    {
+      "english": "You're understanding more each day.",
+      "hebrew": "אתה מבין יותר בכל יום.",
+      "transliteration": "Ata mevin yoter bechol yom.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T02:28:06.808761"
+    },
+    {
+      "english": "Little by little, fluency comes.",
+      "hebrew": "לאט לאט, השטף מגיע.",
+      "transliteration": "Le'at le'at, hashetuf magia.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T02:28:06.808764"
     }
   ],
-  "last_updated": "2027-01-01T17:58:12.290873"
+  "last_updated": "2027-01-02T02:28:06.808766"
 }
